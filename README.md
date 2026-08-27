@@ -1,3 +1,5 @@
+
+
 # MultipleDataSource
 使用ssm框架，配置多数据源自动切换
 ## 说明
@@ -82,7 +84,7 @@ SpringBoot 版本 2.0.3
         return multipleDataSource;
     }
     ```
-4. 如果需要切换数据源，则在指定的方法上加上`@DataSource`注解即可
+4. 如果需要切换数据源，则在指定的方法上加上`@DataSource`注解即可，未标注时默认使用 `db1`
 ```java
 @Override
 @DataSource(DataSourceEnum.DB2)
